@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parkour Network</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-zone">
+            <h1>PARKOUR <span class="highlight">SERVER</span></h1>
+            <p class="subtitle">Magyarország legújabb és legmodernebb ugrálós élménye</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="server-status">
+            <div class="status-box">
+                <h2>SZERVER CÍM (IP)</h2>
+                <p class="ip-address">HAMAROSAN!</p>
+                <button class="btn-copy">IP másolása</button>
+            </div>
+            <div class="status-box">
+                <h2>TÁMOGATOTT VERZIÓ</h2>
+                <p class="version-number">1.19.4</p>
+                <p class="version-sub">Java Edition (Lunar Client ajánlott)</p>
+            </div>
+        </section>
+
+        <section class="cube-section">
+            
+            <div class="cube-card">
+                <div class="cube-header">
+                    <h2>PARKOUR</h2>
+                    <p class="cube-subtitle">Ahol a gravitáció csak egy ajánlás</p>
+                </div>
+                <div class="cube-body">
+                    <p>Szerverünk magját egy teljesen egyedileg fejlesztett parkour rendszer alkotja, amely szakít a unalmas, hagyományos ugrálós pályákkal. Nálunk a precizitás, a reflexek és a ritmusérzék egyszerre döntik el, hogy képes vagy-e elérni a célvonalat. A legkönnyebb bemelegítő szintektől kezdve a profi, pixel-pontos ugrásokig minden stílus megtalálható.</p>
+                    <p>A pályák kialakításánál figyeltünk a modern Minecraft mechanikákra, így a nehezebb szinteken helyet kaptak a checkpointok, a sebességnövelő mezők, az emelő platformok és a trükkös láthatatlan blokkok is. Minden teljesített pálya után szerver-pénzt és rangpontokat kapsz, amikkel újabb és izgalmasabb kihívásokat nyithatsz meg.</p>
+                    <div class="cube-footer">
+                        <a href="https://discord.gg/Cd2r8kHpZb" target="_blank" class="btn-cube">Parkour Discord Csatlakozás</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cube-card">
+                <div class="cube-header">
+                    <h2>FŐ DISCORD</h2>
+                    <p class="cube-subtitle">A közösségünk lüktető szíve</p>
+                </div>
+                <div class="cube-body">
+                    <p>A játék nem ér véget a szerveren belül! Csatlakozz a hivatalos Fő Discord szerverünkhöz, ahol egy hatalmas, pörgős és segítőkész közösség vár rád a nap 24 órájában. Itt azonnal értesülhetsz a legfrissebb frissítésekről, a közelgő versenyekről, és közvetlenül beszélgethetsz a szerver fejlesztőivel és vezetőségével is.</p>
+                    <p>A Discordon dedikált szobákat találsz a legjobb időeredményeid megosztására, kliens- és FPS-optimalizálási tippeket kérhetsz a többi játékostól, valamint itt működik a hibajelentő és ticket rendszerünk is. Ha elakadtál egy pályán, vagy ötleted van egy új funkcióra, a Discord a leggyorsabb út, hogy elérj minket!</p>
+                    <div class="cube-footer">
+                        <a href="https://discord.gg/B4NWb2uz7G" target="_blank" class="btn-cube btn-discord">Csatlakozom a Fő Discordhoz</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cube-card">
+                <div class="cube-header">
+                    <h2>TOPLISTÁK</h2>
+                    <p class="cube-subtitle">Küzdelem a másodpercek ellen</p>
+                </div>
+                <div class="cube-body">
+                    <p>Nálunk minden egyes ezredmásodperc számít. Beépített, tűpontos stopper rendszerünk méri az idődet az indítóvonal átlépésétől kezdve a célnyomásig. A szerver automatikusan menti a legjobb próbálkozásaidat, és folyamatosan frissíti a globális toplistát, amit a játékosok a lobbiban és itt a weblapon is követhetnek.</p>
+                    <p>Minden héten és hónapban automatikus parkour bajnokságokat rendezünk, ahol a leggyorsabb ugrók egyedi kozmetikai kiegészítőket, kitüntetéseket és exkluzív Discord rangokat nyerhetnek. Készülj fel, optimalizáld az útvonalat, and írd be a neved a szerver történelmébe!</p>
+                    <div class="cube-footer">
+                        <a href="https://discord.gg/Cd2r8kHpZb" target="_blank" class="btn-cube">Parkour Infók</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cube-card">
+                <div class="cube-header">
+                    <h2>KOZMETIKUMOK</h2>
+                    <p class="cube-subtitle">Tűnj ki a tömegből ugrás közben</p>
+                </div>
+                <div class="cube-body">
+                    <p>Szeretnéd, ha mindenki téged nézne, miközben átrepülsz a legnehezebb szakaszokon? A sikeresen teljesített parkour pályákért kapott érmékből látványos kozmetikai elemeket vásárolhatsz magadnak a szerver boltjában. Semmilyen előnyt nem adnak a játékban, de elképesztően jól néznek ki!</p>
+                    <p>Válassz a több tucat egyedi részecske-effekt (trails), színes névkiírások, ugrási hanghatások és különleges kalapok közül. Halmozd a pontokat, nyiss ki legendás ládákat, és mutasd meg mindenkinek a szerveren, hogy te már nem egy kezdő ugró vagy, hanem a parkour mestere!</p>
+                    <div class="cube-footer">
+                        <a href="https://discord.gg/B4NWb2uz7G" target="_blank" class="btn-cube">Support & Bolt</a>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="recruitment">
+            <h2>FEJLESZTŐI ÉS MODERÁTORI TAGFELVÉTEL</h2>
+            <p>Egy professzionális parkour szerver mögött egy elkötelezett csapat áll. Jelenleg is aktívan keresünk tapasztalt Minecraft fejlesztőket, ügyes pályaépítőket (buildereket), valamint megbízható moderátorokat, akik segítenek fenntartani a rendet és kezelni a ticketeket a Discordon.</p>
+            <p>Ha értesz a pluginok konfigurálásához, otthonosan mozogsz a hibakeresésben, vagy csak szeretnél egy feltörekvő projekt oszlopos tagja lenni, ne habozz!</p>
+            <div class="btn-group">
+                <a href="https://discord.gg/B4NWb2uz7G" target="_blank" class="btn-apply">Fejlesztőnek jelentkezem</a>
+                <a href="https://discord.gg/B4NWb2uz7G" target="_blank" class="btn-apply btn-secondary">Segítőnek jelentkezem</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Parkour Network. Minden jog fenntartva. A weboldal egyedi kóddal készült.</p>
+    </footer>
+
+</body>
+</html>
